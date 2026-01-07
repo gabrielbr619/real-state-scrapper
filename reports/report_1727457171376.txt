@@ -1,0 +1,794 @@
+Relatório de Tendências do Mercado Imobiliário
+
+1. Preço Médio por Bairro:
+Centro, Santos: R$ 1.316.666,67 (3 imóveis)
+  Preço Mínimo: 290.000,00 
+  Preço Máximo: 2.700.000,00 
+Ponta da Praia, Santos: R$ 1.084.657,70 (1360 imóveis)
+  Preço Mínimo: 0,00 
+  Preço Máximo: 13.900.000,00 
+Gonzaga, Santos: R$ 1.063.743,82 (1891 imóveis)
+  Preço Mínimo: 0,00 
+  Preço Máximo: 12.000.000,00 
+Pompéia, Santos: R$ 967.935,42 (574 imóveis)
+  Preço Mínimo: 0,00 
+  Preço Máximo: 3.350.000,00 
+Boqueirão, Santos: R$ 959.770,96 (2064 imóveis)
+  Preço Mínimo: 0,00 
+  Preço Máximo: 8.700.000,00 
+Centro, São Vicente: R$ 940.000,00 (2 imóveis)
+  Preço Mínimo: 380.000,00 
+  Preço Máximo: 1.500.000,00 
+Embaré, Santos: R$ 891.886,71 (911 imóveis)
+  Preço Mínimo: 0,00 
+  Preço Máximo: 5.320.000,00 
+Aparecida, Santos: R$ 882.101,09 (1144 imóveis)
+  Preço Mínimo: 0,00 
+  Preço Máximo: 7.500.000,00 
+José Menino, Santos: R$ 691.526,28 (888 imóveis)
+  Preço Mínimo: 0,00 
+  Preço Máximo: 5.900.000,00 
+Marapé, Santos: R$ 571.666,56 (835 imóveis)
+  Preço Mínimo: 0,00 
+  Preço Máximo: 3.800.000,00 
+Campo Grande, Santos: R$ 558.684,67 (752 imóveis)
+  Preço Mínimo: 265.000,00 
+  Preço Máximo: 1.713.000,00 
+Paquetá, Santos: R$ 544.300,00 (16 imóveis)
+  Preço Mínimo: 299.000,00 
+  Preço Máximo: 960.000,00 
+Vila Belmiro, Santos: R$ 540.411,63 (209 imóveis)
+  Preço Mínimo: 275.000,00 
+  Preço Máximo: 1.474.000,00 
+Encruzilhada, Santos: R$ 463.299,22 (260 imóveis)
+  Preço Mínimo: 259.000,00 
+  Preço Máximo: 1.401.000,00 
+Estuário, Santos: R$ 429.696,81 (141 imóveis)
+  Preço Mínimo: 265.000,00 
+  Preço Máximo: 1.180.000,00 
+Vila Mathias, Santos: R$ 417.379,49 (357 imóveis)
+  Preço Mínimo: 166.400,00 
+  Preço Máximo: 1.010.000,00 
+Macuco, Santos: R$ 415.590,45 (310 imóveis)
+  Preço Mínimo: 220.000,00 
+  Preço Máximo: 1.034.000,00 
+Vila Nova, Santos: R$ 380.000,00 (1 imóveis)
+  Preço Mínimo: 380.000,00 
+  Preço Máximo: 380.000,00 
+Itararé, São Vicente: R$ 356.666,33 (6 imóveis)
+  Preço Mínimo: 235.000,00 
+  Preço Máximo: 459.999,00 
+Areia Branca, Santos: R$ 346.151,33 (30 imóveis)
+  Preço Mínimo: 220.000,00 
+  Preço Máximo: 745.000,00 
+Vila São Jorge, São Vicente: R$ 338.500,00 (4 imóveis)
+  Preço Mínimo: 318.000,00 
+  Preço Máximo: 376.000,00 
+Santa Maria, Santos: R$ 329.673,33 (3 imóveis)
+  Preço Mínimo: 285.000,00 
+  Preço Máximo: 354.020,00 
+Morro Nova Cintra, Santos: R$ 325.455,71 (35 imóveis)
+  Preço Mínimo: 269.060,00 
+  Preço Máximo: 405.000,00 
+Castelo, Santos: R$ 313.704,64 (56 imóveis)
+  Preço Mínimo: 170.000,00 
+  Preço Máximo: 411.480,00 
+Valongo, Santos: R$ 295.000,00 (1 imóveis)
+  Preço Mínimo: 295.000,00 
+  Preço Máximo: 295.000,00 
+Jabaquara, Santos: R$ 288.209,94 (32 imóveis)
+  Preço Mínimo: 260.702,00 
+  Preço Máximo: 330.000,00 
+Alemoa, Santos: R$ 255.000,00 (1 imóveis)
+  Preço Mínimo: 255.000,00 
+  Preço Máximo: 255.000,00 
+São Jorge, Santos: R$ 253.032,00 (5 imóveis)
+  Preço Mínimo: 190.760,00 
+  Preço Máximo: 285.000,00 
+Saboó, Santos: R$ 236.596,96 (23 imóveis)
+  Preço Mínimo: 134.940,00 
+  Preço Máximo: 300.000,00 
+Rádio Clube, Santos: R$ 230.000,00 (2 imóveis)
+  Preço Mínimo: 230.000,00 
+  Preço Máximo: 230.000,00 
+
+2. Preço por Metro Quadrado por Bairro:
+Pompéia, Santos: R$ 9.345,46/m²
+  Preço Mínimo: 34.090,91/m²
+  Preço Máximo: 34.090,91/m²
+Gonzaga, Santos: R$ 8.774,74/m²
+  Preço Mínimo: 30.555,56/m²
+  Preço Máximo: 30.555,56/m²
+Ponta da Praia, Santos: R$ 8.460,40/m²
+  Preço Mínimo: 27.744,51/m²
+  Preço Máximo: 27.744,51/m²
+Boqueirão, Santos: R$ 8.155,44/m²
+  Preço Mínimo: 23.076,92/m²
+  Preço Máximo: 23.076,92/m²
+Aparecida, Santos: R$ 7.927,33/m²
+  Preço Mínimo: 21.818,18/m²
+  Preço Máximo: 21.818,18/m²
+José Menino, Santos: R$ 7.749,28/m²
+  Preço Mínimo: 32.352,94/m²
+  Preço Máximo: 32.352,94/m²
+Embaré, Santos: R$ 7.709,22/m²
+  Preço Mínimo: 20.882,35/m²
+  Preço Máximo: 20.882,35/m²
+Marapé, Santos: R$ 7.014,48/m²
+  Preço Mínimo: 12.293,97/m²
+  Preço Máximo: 12.293,97/m²
+Vila São Jorge, São Vicente: R$ 6.908,16/m²
+  Preço Mínimo: 7.673,47/m²
+  Preço Máximo: 7.673,47/m²
+Centro, São Vicente: R$ 6.870,45/m²
+  Preço Mínimo: 7.894,74/m²
+  Preço Máximo: 7.894,74/m²
+Macuco, Santos: R$ 6.479,06/m²
+  Preço Mínimo: 12.457,83/m²
+  Preço Máximo: 12.457,83/m²
+Vila Belmiro, Santos: R$ 6.442,04/m²
+  Preço Mínimo: 12.222,22/m²
+  Preço Máximo: 12.222,22/m²
+Campo Grande, Santos: R$ 6.419,85/m²
+  Preço Mínimo: 17.283,95/m²
+  Preço Máximo: 17.283,95/m²
+Valongo, Santos: R$ 6.276,60/m²
+  Preço Mínimo: 6.276,60/m²
+  Preço Máximo: 6.276,60/m²
+Castelo, Santos: R$ 6.242,02/m²
+  Preço Mínimo: 8.397,55/m²
+  Preço Máximo: 8.397,55/m²
+Estuário, Santos: R$ 6.094,54/m²
+  Preço Mínimo: 11.935,48/m²
+  Preço Máximo: 11.935,48/m²
+Vila Mathias, Santos: R$ 6.041,22/m²
+  Preço Mínimo: 12.285,71/m²
+  Preço Máximo: 12.285,71/m²
+Centro, Santos: R$ 5.945,51/m²
+  Preço Mínimo: 10.000,00/m²
+  Preço Máximo: 10.000,00/m²
+Areia Branca, Santos: R$ 5.891,68/m²
+  Preço Mínimo: 7.456,14/m²
+  Preço Máximo: 7.456,14/m²
+Morro Nova Cintra, Santos: R$ 5.799,77/m²
+  Preço Mínimo: 7.115,38/m²
+  Preço Máximo: 7.115,38/m²
+Paquetá, Santos: R$ 5.776,24/m²
+  Preço Mínimo: 10.322,58/m²
+  Preço Máximo: 10.322,58/m²
+Encruzilhada, Santos: R$ 5.710,35/m²
+  Preço Mínimo: 12.853,21/m²
+  Preço Máximo: 12.853,21/m²
+Jabaquara, Santos: R$ 5.477,53/m²
+  Preço Mínimo: 7.857,14/m²
+  Preço Máximo: 7.857,14/m²
+Itararé, São Vicente: R$ 4.769,02/m²
+  Preço Mínimo: 5.749,99/m²
+  Preço Máximo: 5.749,99/m²
+Santa Maria, Santos: R$ 4.701,04/m²
+  Preço Mínimo: 4.849,59/m²
+  Preço Máximo: 4.849,59/m²
+Alemoa, Santos: R$ 4.636,36/m²
+  Preço Mínimo: 4.636,36/m²
+  Preço Máximo: 4.636,36/m²
+Vila Nova, Santos: R$ 4.418,60/m²
+  Preço Mínimo: 4.418,60/m²
+  Preço Máximo: 4.418,60/m²
+Saboó, Santos: R$ 4.001,56/m²
+  Preço Mínimo: 5.813,95/m²
+  Preço Máximo: 5.813,95/m²
+São Jorge, Santos: R$ 3.737,61/m²
+  Preço Mínimo: 4.769,00/m²
+  Preço Máximo: 4.769,00/m²
+Rádio Clube, Santos: R$ 3.650,79/m²
+  Preço Mínimo: 3.650,79/m²
+  Preço Máximo: 3.650,79/m²
+
+3. Preço Médio por Número de Quartos:
+1 quarto(s): R$ 433.177,32 (1679 imóveis)
+2 quarto(s): R$ 605.490,22 (5903 imóveis)
+3 quarto(s): R$ 1.102.761,70 (3759 imóveis)
+4 quarto(s): R$ 2.733.708,84 (543 imóveis)
+5 quarto(s): R$ 2.418.242,86 (28 imóveis)
+6 quarto(s): R$ 1.255.000,00 (4 imóveis)
+
+4. Análise de Condomínio por Bairro:
+Gonzaga, Santos:
+  Média: R$ 2.186,21
+  Máximo: R$ 690.000,00
+  Mínimo: R$ 10,00
+  Número de imóveis: 1388
+
+Campo Grande, Santos:
+  Média: R$ 2.096,31
+  Máximo: R$ 810.000,00
+  Mínimo: R$ 55,00
+  Número de imóveis: 599
+
+José Menino, Santos:
+  Média: R$ 1.832,23
+  Máximo: R$ 650.000,00
+  Mínimo: R$ 100,00
+  Número de imóveis: 658
+
+Boqueirão, Santos:
+  Média: R$ 1.675,79
+  Máximo: R$ 850.000,00
+  Mínimo: R$ 10,00
+  Número de imóveis: 1569
+
+Centro, São Vicente:
+  Média: R$ 1.344,50
+  Máximo: R$ 1.990,00
+  Mínimo: R$ 699,00
+  Número de imóveis: 2
+
+Ponta da Praia, Santos:
+  Média: R$ 1.113,07
+  Máximo: R$ 70.926,00
+  Mínimo: R$ 2,00
+  Número de imóveis: 1007
+
+Pompéia, Santos:
+  Média: R$ 1.062,41
+  Máximo: R$ 2.500,00
+  Mínimo: R$ 127,00
+  Número de imóveis: 460
+
+Aparecida, Santos:
+  Média: R$ 937,27
+  Máximo: R$ 5.900,00
+  Mínimo: R$ 215,00
+  Número de imóveis: 890
+
+Centro, Santos:
+  Média: R$ 901,50
+  Máximo: R$ 1.200,00
+  Mínimo: R$ 603,00
+  Número de imóveis: 2
+
+Embaré, Santos:
+  Média: R$ 884,35
+  Máximo: R$ 4.000,00
+  Mínimo: R$ 10,00
+  Número de imóveis: 683
+
+Vila Belmiro, Santos:
+  Média: R$ 713,30
+  Máximo: R$ 4.150,00
+  Mínimo: R$ 270,00
+  Número de imóveis: 145
+
+Estuário, Santos:
+  Média: R$ 652,44
+  Máximo: R$ 1.800,00
+  Mínimo: R$ 320,00
+  Número de imóveis: 85
+
+Marapé, Santos:
+  Média: R$ 645,66
+  Máximo: R$ 2.900,00
+  Mínimo: R$ 35,00
+  Número de imóveis: 627
+
+Paquetá, Santos:
+  Média: R$ 629,25
+  Máximo: R$ 1.050,00
+  Mínimo: R$ 330,00
+  Número de imóveis: 16
+
+Encruzilhada, Santos:
+  Média: R$ 601,65
+  Máximo: R$ 1.500,00
+  Mínimo: R$ 300,00
+  Número de imóveis: 214
+
+Itararé, São Vicente:
+  Média: R$ 553,17
+  Máximo: R$ 750,00
+  Mínimo: R$ 382,00
+  Número de imóveis: 6
+
+Vila Mathias, Santos:
+  Média: R$ 547,88
+  Máximo: R$ 1.250,00
+  Mínimo: R$ 100,00
+  Número de imóveis: 281
+
+Macuco, Santos:
+  Média: R$ 515,97
+  Máximo: R$ 950,00
+  Mínimo: R$ 100,00
+  Número de imóveis: 231
+
+Vila São Jorge, São Vicente:
+  Média: R$ 462,50
+  Máximo: R$ 650,00
+  Mínimo: R$ 400,00
+  Número de imóveis: 4
+
+Santa Maria, Santos:
+  Média: R$ 447,33
+  Máximo: R$ 500,00
+  Mínimo: R$ 342,00
+  Número de imóveis: 3
+
+Areia Branca, Santos:
+  Média: R$ 416,38
+  Máximo: R$ 585,00
+  Mínimo: R$ 175,00
+  Número de imóveis: 24
+
+Morro Nova Cintra, Santos:
+  Média: R$ 412,71
+  Máximo: R$ 580,00
+  Mínimo: R$ 297,00
+  Número de imóveis: 24
+
+Castelo, Santos:
+  Média: R$ 409,24
+  Máximo: R$ 650,00
+  Mínimo: R$ 265,00
+  Número de imóveis: 34
+
+Saboó, Santos:
+  Média: R$ 405,00
+  Máximo: R$ 520,00
+  Mínimo: R$ 230,00
+  Número de imóveis: 17
+
+Jabaquara, Santos:
+  Média: R$ 375,23
+  Máximo: R$ 650,00
+  Mínimo: R$ 10,00
+  Número de imóveis: 13
+
+Alemoa, Santos:
+  Média: R$ 350,00
+  Máximo: R$ 350,00
+  Mínimo: R$ 350,00
+  Número de imóveis: 1
+
+Rádio Clube, Santos:
+  Média: R$ 300,00
+  Máximo: R$ 300,00
+  Mínimo: R$ 300,00
+  Número de imóveis: 2
+
+Vila Nova, Santos:
+  Média: R$ 270,00
+  Máximo: R$ 270,00
+  Mínimo: R$ 270,00
+  Número de imóveis: 1
+
+São Jorge, Santos:
+  Média: R$ 214,00
+  Máximo: R$ 300,00
+  Mínimo: R$ 153,00
+  Número de imóveis: 4
+
+
+5. Preço Médio por Número de Vagas de Estacionamento:
+0 vaga(s): R$ 455.555,72 (901 imóveis)
+1 vaga(s): R$ 588.072,53 (8064 imóveis)
+2 vaga(s): R$ 1.248.743,66 (2227 imóveis)
+3 vaga(s): R$ 2.353.992,19 (527 imóveis)
+4 vaga(s): R$ 4.440.870,51 (156 imóveis)
+5 vaga(s): R$ 2.744.173,91 (23 imóveis)
+6 vaga(s): R$ 6.394.900,00 (10 imóveis)
+9 vaga(s): R$ 705.000,00 (2 imóveis)
+10 vaga(s): R$ 795.000,00 (1 imóveis)
+11 vaga(s): R$ 580.000,00 (1 imóveis)
+13 vaga(s): R$ 1.550.000,00 (1 imóveis)
+18 vaga(s): R$ 1.280.000,00 (1 imóveis)
+20 vaga(s): R$ 2.147.500,00 (2 imóveis)
+
+6. Listagens Mais Recentes:
+1. Encruzilhada, Santos
+   Preço: R$ 318.000,00
+   Localização: Encruzilhada, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+2. Gonzaga, Santos
+   Preço: R$ 450.000,00
+   Localização: Gonzaga, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+3. Ponta da Praia, Santos
+   Preço: R$ 630.000,00
+   Localização: Ponta da Praia, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+4. Ponta da Praia, Santos
+   Preço: R$ 1.690.000,00
+   Localização: Ponta da Praia, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+5. Ponta da Praia, Santos
+   Preço: R$ 342.000,00
+   Localização: Ponta da Praia, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+6. Gonzaga, Santos
+   Preço: R$ 398.540,00
+   Localização: Gonzaga, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+7. Ponta da Praia, Santos
+   Preço: R$ 1.020.000,00
+   Localização: Ponta da Praia, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+8. Boqueirão, Santos
+   Preço: R$ 335.000,00
+   Localização: Boqueirão, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+9. Boqueirão, Santos
+   Preço: R$ 440.000,00
+   Localização: Boqueirão, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+10. Aparecida, Santos
+   Preço: R$ 320.000,00
+   Localização: Aparecida, Santos
+   Data de listagem: 27/09/2024, 13:31:46
+
+
+7. Análise de Distribuição de Áreas por Bairro:
+Centro, Santos:
+  Área Média: 320,33 m²
+  Área Máxima: 800,00 m²
+  Área Mínima: 65,00 m²
+  Número de imóveis: 3
+
+Centro, São Vicente:
+  Área Média: 127,50 m²
+  Área Máxima: 190,00 m²
+  Área Mínima: 65,00 m²
+  Número de imóveis: 2
+
+Gonzaga, Santos:
+  Área Média: 120,28 m²
+  Área Máxima: 581,00 m²
+  Área Mínima: 25,00 m²
+  Número de imóveis: 1891
+
+Ponta da Praia, Santos:
+  Área Média: 119,05 m²
+  Área Máxima: 538,00 m²
+  Área Mínima: 30,00 m²
+  Número de imóveis: 1360
+
+Boqueirão, Santos:
+  Área Média: 116,88 m²
+  Área Máxima: 660,00 m²
+  Área Mínima: 22,00 m²
+  Número de imóveis: 2064
+
+Embaré, Santos:
+  Área Média: 110,16 m²
+  Área Máxima: 506,00 m²
+  Área Mínima: 37,00 m²
+  Número de imóveis: 911
+
+Pompéia, Santos:
+  Área Média: 106,80 m²
+  Área Máxima: 340,00 m²
+  Área Mínima: 22,00 m²
+  Número de imóveis: 574
+
+Aparecida, Santos:
+  Área Média: 105,32 m²
+  Área Máxima: 455,00 m²
+  Área Mínima: 20,00 m²
+  Número de imóveis: 1144
+
+Paquetá, Santos:
+  Área Média: 96,00 m²
+  Área Máxima: 130,00 m²
+  Área Mínima: 69,00 m²
+  Número de imóveis: 16
+
+Campo Grande, Santos:
+  Área Média: 89,16 m²
+  Área Máxima: 265,00 m²
+  Área Mínima: 41,00 m²
+  Número de imóveis: 752
+
+José Menino, Santos:
+  Área Média: 89,10 m²
+  Área Máxima: 360,00 m²
+  Área Mínima: 28,00 m²
+  Número de imóveis: 888
+
+Vila Belmiro, Santos:
+  Área Média: 87,15 m²
+  Área Máxima: 378,00 m²
+  Área Mínima: 30,00 m²
+  Número de imóveis: 209
+
+Vila Nova, Santos:
+  Área Média: 86,00 m²
+  Área Máxima: 86,00 m²
+  Área Mínima: 86,00 m²
+  Número de imóveis: 1
+
+Marapé, Santos:
+  Área Média: 84,13 m²
+  Área Máxima: 377,00 m²
+  Área Mínima: 40,00 m²
+  Número de imóveis: 835
+
+Encruzilhada, Santos:
+  Área Média: 82,67 m²
+  Área Máxima: 243,00 m²
+  Área Mínima: 42,00 m²
+  Número de imóveis: 260
+
+Itararé, São Vicente:
+  Área Média: 75,83 m²
+  Área Máxima: 100,00 m²
+  Área Mínima: 50,00 m²
+  Número de imóveis: 6
+
+Estuário, Santos:
+  Área Média: 74,38 m²
+  Área Máxima: 183,00 m²
+  Área Mínima: 31,00 m²
+  Número de imóveis: 141
+
+Vila Mathias, Santos:
+  Área Média: 73,33 m²
+  Área Máxima: 240,00 m²
+  Área Mínima: 40,00 m²
+  Número de imóveis: 357
+
+São Jorge, Santos:
+  Área Média: 70,60 m²
+  Área Máxima: 92,00 m²
+  Área Mínima: 40,00 m²
+  Número de imóveis: 5
+
+Santa Maria, Santos:
+  Área Média: 70,00 m²
+  Área Máxima: 74,00 m²
+  Área Mínima: 63,00 m²
+  Número de imóveis: 3
+
+Macuco, Santos:
+  Área Média: 69,14 m²
+  Área Máxima: 180,00 m²
+  Área Mínima: 27,00 m²
+  Número de imóveis: 310
+
+Areia Branca, Santos:
+  Área Média: 65,97 m²
+  Área Máxima: 250,00 m²
+  Área Mínima: 40,00 m²
+  Número de imóveis: 30
+
+Rádio Clube, Santos:
+  Área Média: 63,00 m²
+  Área Máxima: 63,00 m²
+  Área Mínima: 63,00 m²
+  Número de imóveis: 2
+
+Saboó, Santos:
+  Área Média: 59,91 m²
+  Área Máxima: 70,00 m²
+  Área Mínima: 43,00 m²
+  Número de imóveis: 23
+
+Morro Nova Cintra, Santos:
+  Área Média: 56,89 m²
+  Área Máxima: 99,00 m²
+  Área Mínima: 44,00 m²
+  Número de imóveis: 35
+
+Alemoa, Santos:
+  Área Média: 55,00 m²
+  Área Máxima: 55,00 m²
+  Área Mínima: 55,00 m²
+  Número de imóveis: 1
+
+Jabaquara, Santos:
+  Área Média: 54,97 m²
+  Área Máxima: 89,00 m²
+  Área Mínima: 42,00 m²
+  Número de imóveis: 32
+
+Castelo, Santos:
+  Área Média: 50,57 m²
+  Área Máxima: 87,00 m²
+  Área Mínima: 43,00 m²
+  Número de imóveis: 56
+
+Vila São Jorge, São Vicente:
+  Área Média: 49,00 m²
+  Área Máxima: 49,00 m²
+  Área Mínima: 49,00 m²
+  Número de imóveis: 4
+
+Valongo, Santos:
+  Área Média: 47,00 m²
+  Área Máxima: 47,00 m²
+  Área Mínima: 47,00 m²
+  Número de imóveis: 1
+
+
+8. Análise de IPTU por Bairro:
+Centro, São Vicente:
+  Média: R$ 4.710,00
+  Máximo: R$ 4.860,00
+  Mínimo: R$ 4.560,00
+  Número de imóveis: 2
+
+Vila Belmiro, Santos:
+  Média: R$ 3.913,42
+  Máximo: R$ 380.000,00
+  Mínimo: R$ 50,00
+  Número de imóveis: 144
+
+Paquetá, Santos:
+  Média: R$ 2.364,88
+  Máximo: R$ 3.840,00
+  Mínimo: R$ 804,00
+  Número de imóveis: 16
+
+Boqueirão, Santos:
+  Média: R$ 1.876,76
+  Máximo: R$ 22.548,00
+  Mínimo: R$ 12,00
+  Número de imóveis: 1556
+
+Ponta da Praia, Santos:
+  Média: R$ 1.857,77
+  Máximo: R$ 30.277,00
+  Mínimo: R$ 12,00
+  Número de imóveis: 1003
+
+Gonzaga, Santos:
+  Média: R$ 1.806,27
+  Máximo: R$ 27.313,00
+  Mínimo: R$ 12,00
+  Número de imóveis: 1369
+
+Pompéia, Santos:
+  Média: R$ 1.597,53
+  Máximo: R$ 12.600,00
+  Mínimo: R$ 46,00
+  Número de imóveis: 459
+
+Castelo, Santos:
+  Média: R$ 1.550,04
+  Máximo: R$ 2.400,00
+  Mínimo: R$ 24,00
+  Número de imóveis: 27
+
+Embaré, Santos:
+  Média: R$ 1.511,96
+  Máximo: R$ 16.560,00
+  Mínimo: R$ 10,00
+  Número de imóveis: 665
+
+Aparecida, Santos:
+  Média: R$ 1.428,66
+  Máximo: R$ 15.696,00
+  Mínimo: R$ 12,00
+  Número de imóveis: 863
+
+Itararé, São Vicente:
+  Média: R$ 1.397,83
+  Máximo: R$ 3.300,00
+  Mínimo: R$ 38,00
+  Número de imóveis: 6
+
+Campo Grande, Santos:
+  Média: R$ 1.371,96
+  Máximo: R$ 151.600,00
+  Mínimo: R$ 10,00
+  Número de imóveis: 593
+
+Marapé, Santos:
+  Média: R$ 1.305,24
+  Máximo: R$ 13.200,00
+  Mínimo: R$ 2,00
+  Número de imóveis: 624
+
+Vila São Jorge, São Vicente:
+  Média: R$ 1.266,50
+  Máximo: R$ 2.388,00
+  Mínimo: R$ 199,00
+  Número de imóveis: 4
+
+José Menino, Santos:
+  Média: R$ 1.217,28
+  Máximo: R$ 22.488,00
+  Mínimo: R$ 3,00
+  Número de imóveis: 637
+
+Santa Maria, Santos:
+  Média: R$ 1.210,00
+  Máximo: R$ 1.800,00
+  Mínimo: R$ 90,00
+  Número de imóveis: 3
+
+Areia Branca, Santos:
+  Média: R$ 1.119,00
+  Máximo: R$ 3.095,00
+  Mínimo: R$ 85,00
+  Número de imóveis: 26
+
+Rádio Clube, Santos:
+  Média: R$ 1.080,00
+  Máximo: R$ 1.080,00
+  Mínimo: R$ 1.080,00
+  Número de imóveis: 2
+
+Vila Mathias, Santos:
+  Média: R$ 1.074,37
+  Máximo: R$ 5.280,00
+  Mínimo: R$ 25,00
+  Número de imóveis: 282
+
+Encruzilhada, Santos:
+  Média: R$ 999,25
+  Máximo: R$ 5.808,00
+  Mínimo: R$ 50,00
+  Número de imóveis: 213
+
+Estuário, Santos:
+  Média: R$ 914,30
+  Máximo: R$ 6.540,00
+  Mínimo: R$ 12,00
+  Número de imóveis: 92
+
+Saboó, Santos:
+  Média: R$ 894,81
+  Máximo: R$ 1.704,00
+  Mínimo: R$ 54,00
+  Número de imóveis: 16
+
+Macuco, Santos:
+  Média: R$ 869,57
+  Máximo: R$ 3.600,00
+  Mínimo: R$ 12,00
+  Número de imóveis: 229
+
+Morro Nova Cintra, Santos:
+  Média: R$ 839,60
+  Máximo: R$ 2.160,00
+  Mínimo: R$ 10,00
+  Número de imóveis: 10
+
+Vila Nova, Santos:
+  Média: R$ 550,00
+  Máximo: R$ 550,00
+  Mínimo: R$ 550,00
+  Número de imóveis: 1
+
+Jabaquara, Santos:
+  Média: R$ 505,69
+  Máximo: R$ 1.462,00
+  Mínimo: R$ 10,00
+  Número de imóveis: 13
+
+Centro, Santos:
+  Média: R$ 345,50
+  Máximo: R$ 351,00
+  Mínimo: R$ 340,00
+  Número de imóveis: 2
+
+São Jorge, Santos:
+  Média: R$ 276,00
+  Máximo: R$ 660,00
+  Mínimo: R$ 97,00
+  Número de imóveis: 4
+
+Alemoa, Santos:
+  Média: R$ 125,00
+  Máximo: R$ 125,00
+  Mínimo: R$ 125,00
+  Número de imóveis: 1
+

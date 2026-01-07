@@ -1,0 +1,17 @@
+Relatório de Tendências do Mercado Imobiliário
+
+1. Preço Médio por Bairro:
+
+2. Preço por Metro Quadrado por Bairro:
+
+3. Preço Médio por Número de Quartos:
+
+4. Análise de Condomínio por Bairro:
+
+5. Preço Médio por Número de Vagas de Estacionamento:
+
+6. Listagens Mais Recentes:
+
+7. Análise de Distribuição de Áreas por Bairro:
+
+8. Análise de IPTU por Bairro:
